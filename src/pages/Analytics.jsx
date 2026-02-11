@@ -10,13 +10,13 @@ import {
 
 const Analytics = () => {
   return (
-    <div className="flex-1 min-h-screen p-8">
-      <header className="mb-12">
-        <h1 className="text-3xl font-bold text-white mb-2">Analytics Overview</h1>
-        <p className="text-slate-400">Track your project performance and team productivity.</p>
+    <div className="flex-1 min-h-screen p-4 md:p-8">
+      <header className="mb-8 md:mb-12">
+        <h1 className="text-2xl md:text-3xl font-bold text-white mb-2">Analytics Overview</h1>
+        <p className="text-slate-400 text-sm md:text-base">Track your project performance and team productivity.</p>
       </header>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6 mb-8 md:mb-12">
         {[
           { label: 'Active Users', value: '1,284', change: '+12%', icon: Users, color: 'indigo' },
           { label: 'Avg. Completion', value: '84%', change: '+5%', icon: Activity, color: 'emerald' },

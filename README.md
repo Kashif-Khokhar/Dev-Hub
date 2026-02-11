@@ -2,8 +2,9 @@
 
 ![Dev-Hub Banner](https://img.shields.io/badge/Status-Frontend_Prototype-blue?style=for-the-badge)
 ![Tech Stack](https://img.shields.io/badge/Tech_Stack-React_%7C_Router_%7C_Tailwind-6366f1?style=for-the-badge)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-success?style=for-the-badge&logo=vercel)](https://dev-hub-ashy.vercel.app/)
 
-Dev-Hub is a professional-grade project management ecosystem designed to transition basic web utilities into an interconnected enterprise system. It provides real-time monitoring of project lifecycles, progress tracking, and task prioritization with a focus on high-end aesthetics.
+Dev-Hub is a professional-grade project management ecosystem designed to transition basic web utilities into an interconnected enterprise system. It features **Full Mobile Responsiveness** with a custom navigation system, real-time project monitoring, and high-end glassmorphic aesthetics.
 
 ## 🚀 Key Features
 

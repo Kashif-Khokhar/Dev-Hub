@@ -24,7 +24,7 @@ const Sidebar = () => {
   ];
 
   return (
-    <aside className={`glass h-screen fixed left-0 top-0 transition-all duration-300 z-50 flex flex-col ${isCollapsed ? 'w-20' : 'w-64'}`}>
+    <aside className={`glass h-screen fixed left-0 top-0 transition-all duration-300 z-50 hidden lg:flex flex-col ${isCollapsed ? 'w-20' : 'w-64'}`}>
       <div className="p-6 flex items-center justify-between">
         {!isCollapsed && (
           <div className="flex items-center gap-2">
